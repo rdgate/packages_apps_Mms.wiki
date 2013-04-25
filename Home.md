@@ -9,7 +9,7 @@ Welcome to the packages_apps_Mms wiki!
 * Enterキーで送信する/しないオプション追加(cm7から移植)
 * 添付画像リサイズ max 640x480 -> 1300x1300に変更
 <br>
-（以下、【Google】 Galaxy Nexus Global 【Samsung】 Part2 [>>427](http://anago.2ch.net/test/read.cgi/smartphone/1326612375/427)氏のソースからマージ）
+（以下、【Google】 Galaxy Nexus Global 【Samsung】 Part2 [>>455](http://anago.2ch.net/test/read.cgi/smartphone/1326612375/455)氏のソースからマージ）
 * gmailとかの文字化け対策(takuo氏の2.x向けから移植)
 * メールアドレスのインテントで起動
 * 送信先候補にメールアドレスを追加
