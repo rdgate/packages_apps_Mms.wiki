@@ -4,9 +4,9 @@ Welcome to the packages_apps_Mms wiki!
 
 * AOKP jb-mr1ベース
 * 絵文字コードをSoftbank private Unicode emoji code pointsに変更
-* 絵文字をカーソル位置に挿入するように修正(cm10から移植)
+* 絵文字をカーソル位置に挿入するように修正(cm10から移植)　→AOKPにmerge
 * カスタムUser-Agentオプション追加(cm7から移植)
-* Enterキーで送信する/しないオプション追加(cm7から移植)
+* <strike>Enterキーで送信する/しないオプション追加(cm7から移植)</strike>　→AOKPに別実装がmergeされたためrevert
 * 添付画像リサイズ max 640x480 -> 1300x1300に変更
 <br>
 （以下、【Google】 Galaxy Nexus Global 【Samsung】 Part2 [>>455](http://anago.2ch.net/test/read.cgi/smartphone/1326612375/455)氏のソースからマージ）
