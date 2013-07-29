@@ -3,6 +3,9 @@ Welcome to the packages_apps_Mms wiki!
 4.3用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/kewn2c7gitzfgxl/XEG2XEeOXz)
 
+* cm-10.2ベース
+* その他、↓と同じ
+
 ---
 4.2用
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/jktyuvzi7u3p2dn/wnuiDibITZ)
