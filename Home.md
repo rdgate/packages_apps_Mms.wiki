@@ -1,14 +1,14 @@
 Welcome to the packages_apps_Mms wiki!
 
-4.3用
-[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/kewn2c7gitzfgxl/XEG2XEeOXz)
+### 4.3用
+[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
 
 * cm-10.2ベース
 * その他、↓と同じ
 
----
-4.2用
-[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/jktyuvzi7u3p2dn/wnuiDibITZ)
+***
+### 4.2用
+[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh)
 
 * AOKP jb-mr1ベース
 * <strike>絵文字コードをSoftbank private Unicode emoji code pointsに変更</strike> → 絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
