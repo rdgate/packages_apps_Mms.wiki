@@ -1,6 +1,6 @@
 Welcome to the packages_apps_Mms wiki!
 
-[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/pcdxz4me61sjlnl/GrHp4lBJ4Q)
+[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/jktyuvzi7u3p2dn/wnuiDibITZ)
 
 * AOKP jb-mr1ベース
 * <strike>絵文字コードをSoftbank private Unicode emoji code pointsに変更</strike> → 絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
