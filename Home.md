@@ -1,9 +1,10 @@
 Welcome to the packages_apps_Mms wiki!
 
-### cm-10.2用
+### 4.3用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
 
 * cm-10.2ベース
+* cm以外のROMでも動作するようにGestureLibrary取り込み
 * その他、↓と同じ
 
 ***
