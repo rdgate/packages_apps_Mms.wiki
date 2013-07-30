@@ -1,6 +1,6 @@
 Welcome to the packages_apps_Mms wiki!
 
-### 4.3用
+### cm-10.2用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
 
 * cm-10.2ベース
