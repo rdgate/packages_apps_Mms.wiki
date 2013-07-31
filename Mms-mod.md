@@ -1,6 +1,6 @@
-Welcome to the packages_apps_Mms wiki!
+SoftBankで使えるMms.apk
 
-### 4.3用
+### Android 4.3用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
 
 * cm-10.2ベース
@@ -8,7 +8,7 @@ Welcome to the packages_apps_Mms wiki!
 * その他、↓と同じ
 
 ***
-### 4.2用
+### Android 4.2用
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh)
 
 * AOKP jb-mr1ベース
