@@ -1,4 +1,4 @@
-SoftBankで使えるMms.apk
+ソフトバンクで使えるMms.apk
 
 ### Android 4.3用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
@@ -12,7 +12,7 @@ SoftBankで使えるMms.apk
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh)
 
 * AOKP jb-mr1ベース
-* <strike>絵文字コードをSoftbank private Unicode emoji code pointsに変更</strike> → 絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
+* <strike>絵文字コードをSoftbank private Unicode emoji code pointsに変更</strike> → SoftBank絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
 * 絵文字をカーソル位置に挿入するように修正(cm10から移植) → AOKPにmerge
 * カスタムUser-Agentオプション追加(cm7から移植) → AOKPにmerge
 * <strike>Enterキーで送信する/しないオプション追加(cm7から移植)</strike> → AOKPに別実装(ソフトキーボードタイプ)がmergeされたためrevert
