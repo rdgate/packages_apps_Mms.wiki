@@ -1,6 +1,11 @@
 ソフトバンクで使えるMms.apk
+* 絵文字対応
+* カスタムUser-Agent
+* メールアドレス補完、インテント対応
+* リッチテキストメール文字化け対策
 
-### Android 4.3用
+***
+### Android 4.3 (jb-mr2)用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
 
 * cm-10.2ベース
@@ -8,7 +13,7 @@
 * その他、↓と同じ
 
 ***
-### Android 4.2用
+### Android 4.2 (jb-mr1)用
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh)
 
 * AOKP jb-mr1ベース
@@ -19,6 +24,6 @@
 * 添付画像リサイズ max 640x480 -> 1300x1300に変更
 <br>
 （以下、【Google】 Galaxy Nexus Global 【Samsung】 Part2 [>>455](http://anago.2ch.net/test/read.cgi/smartphone/1326612375/455)氏のソースからmerge）
-* gmailとかの文字化け対策(takuo氏の2.x向けから移植)
+* [Yahooメールとかのリッチテキストメール文字化け対策](http://blog.takuo.jp/2010/09/yahoo-rich-text-mail-mmsapk.html)(takuo氏の2.x向けから移植)
 * メールアドレスのインテントで起動
 * 送信先候補にメールアドレスを追加
