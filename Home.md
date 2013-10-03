@@ -10,7 +10,7 @@
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
 
 * cm-10.2ベース
-* cm以外のROMでも動作するようにGestureLibrary取り込み
+* non-cm用はGestureLibrary取り込み＆ブラックリスト非対応化
 * その他、↓と同じ
 
 ***
