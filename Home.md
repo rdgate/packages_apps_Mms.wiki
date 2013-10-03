@@ -1,4 +1,4 @@
-SoftBankで使えるMms.apk
+ソフトバンクで使えるMms.apk
 * 絵文字対応
 * カスタムUser-Agent
 * メールアドレス補完、インテント起動
