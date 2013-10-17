@@ -7,7 +7,7 @@
 
 ***
 ### Android 4.3 (jb-mr2)用
-[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc)
+[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/17更新)
 
 * cm-10.2ベース
 * non-cm用はGestureLibrary取り込み＆ブラックリスト非対応化
@@ -15,7 +15,7 @@
 
 ***
 ### Android 4.2 (jb-mr1)用
-[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh)
+[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
 
 * AOKP jb-mr1ベース
 * <strike>絵文字コードをSoftBank private Unicode emoji code pointsに変更</strike> → SoftBank絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
