@@ -6,8 +6,8 @@
 * ジェスチャーテンプレート(4.3用のみ)
 
 ![絵文字](https://dl.dropbox.com/s/e54lpx3y1tgptgf/emoji.jpg)　
-![カスタムUser-Agent](https://dl.dropbox.com/s/f02dpizz97vkbfp/user-agent.jpg)
-
+![カスタムUser-Agent](https://dl.dropbox.com/s/f02dpizz97vkbfp/user-agent.jpg)　
+![ジェスチャーテンプレート](https://dl.dropbox.com/s/lb4v2wxfoi84439/gesture.jpg)
 ***
 ### Android 4.3 (jb-mr2)用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/17更新)
