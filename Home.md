@@ -3,7 +3,7 @@
 * カスタムUser-Agent
 * メールアドレス補完、インテント起動
 * リッチテキストメール文字化け対策
-* ジェスチャーテンプレート(non-cm可、4.3用のみ)
+* ジェスチャーテンプレート(non-cm対応、4.3用のみ)
 
 ![絵文字](https://dl.dropbox.com/s/e54lpx3y1tgptgf/emoji.jpg)　
 ![カスタムUser-Agent](https://dl.dropbox.com/s/f02dpizz97vkbfp/user-agent.jpg)　
