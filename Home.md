@@ -3,17 +3,21 @@
 * カスタムUser-Agent
 * メールアドレス補完、インテント起動
 * リッチテキストメール文字化け対策
-* ジェスチャーテンプレート(non-cm対応、4.3用のみ)
+* ジェスチャーテンプレート (4.3用のみ)
+* 非root端末にユーザーアプリとしてインストール可 (4.3用 non-cm版のみ)
 
 ![絵文字](https://dl.dropbox.com/s/e54lpx3y1tgptgf/emoji.jpg)　
 ![カスタムUser-Agent](https://dl.dropbox.com/s/f02dpizz97vkbfp/user-agent.jpg)　
 ![ジェスチャーテンプレート](https://dl.dropbox.com/s/lb4v2wxfoi84439/gesture.jpg)
 ***
 ### Android 4.3 (jb-mr2)用
-[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/17更新)
+[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/19更新)
 
 * cm-10.2ベース
-* non-cm用はGestureLibrary取り込み＆ブラックリスト非対応化
+* non-cm版(CyanogenMod以外のROM向け)のみ以下変更
+ * GestureLibrary取り込み
+ * ブラックリスト非対応化
+ * パッケージ名をcom.android.mms2に変更
 * その他、↓と同じ
 
 ***
