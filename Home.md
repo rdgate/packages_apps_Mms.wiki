@@ -16,7 +16,7 @@
 * cm-10.2ベース
 * non-cm版(CyanogenMod以外のROM向け)のみ以下変更
  * GestureLibrary取り込み
- * ブラックリスト非対応化
+ * ブラックリスト機能削除
  * パッケージ名をcom.android.mms2に変更
 * その他、↓と同じ
 
