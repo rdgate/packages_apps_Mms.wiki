@@ -3,6 +3,7 @@
 * カスタムUser-Agent
 * メールアドレス補完、インテント起動
 * リッチテキストメール文字化け対策
+* クイックリプライ
 * ジェスチャーテンプレート
 * 非root端末にユーザーアプリとしてインストール可
 
@@ -12,23 +13,29 @@
 ***
 ### Android 4.4 (kitkat)用
 [Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/11/30更新)
-* cm-11.0ベース
-* その他、↓とだいたい同じ
+* CyanogenMod 11.0 ベース
+* パッケージ名はcom.android.mmsのまま（Stock ROMに入っていないので）
+* その他、↓と同じ
 
 ***
 ### Android 4.3 (jb-mr2)用
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/19更新)
-* cm-10.2ベース
+* CyanogenMod 10.2 ベース
 * non-cm版(CyanogenMod以外のROM向け)のみ以下変更
- * GestureLibrary取り込み
+ * GestureLibrary取り込み（不要だったかも…）
  * ブラックリスト機能削除
- * パッケージ名をcom.android.mms2に変更
+ * パッケージ名をcom.android.mms2に変更（ユーザーアプリとしてインストール可）
 * その他、↓と同じ
 
 ***
 ### Android 4.2 (jb-mr1)用
+[Mms-cm-10.1-mod.apk](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/01更新)
+* CyanogenMod 10.1 ベース
+* パッケージ名をcom.android.mms2に変更（ユーザーアプリとしてインストール可）
+* その他、↓と同じ
+
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
-* AOKP jb-mr1ベース
+* AOKP jb-mr1 ベース
 * パッケージ名はcom.android.mmsのまま（/system/app/Mms.apkと差し替え要）
 * <strike>絵文字コードをSoftBank private Unicode emoji code pointsに変更</strike> → SoftBank絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
 * 絵文字をカーソル位置に挿入するように修正(cm10から移植) → AOKPにmerge
