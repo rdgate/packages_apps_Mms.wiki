@@ -1,4 +1,4 @@
-ソフトバンクで使えるMms.apk (Android 4.2 / 4.3 / 4.4)
+ソフトバンクで使えるMms.apk for Android 4.2 / 4.3 / 4.4
 * 絵文字対応
 * カスタムUser-Agent
 * 送信先候補メールアドレス表示
