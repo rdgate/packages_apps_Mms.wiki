@@ -1,4 +1,4 @@
-ソフトバンクで使えるMms.apk (Android 4.2 / 4.3 / 4.4用)
+ソフトバンクで使えるMms.apk (Android 4.2 / 4.3 / 4.4)
 * 絵文字対応
 * カスタムUser-Agent
 * 送信先候補メールアドレス表示
@@ -13,7 +13,7 @@
 ![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)　
 ![ジェスチャーテンプレート](https://dl.dropbox.com/s/n7nwgrwrvd85o2u/gesture.jpg)
 ***
-### Android 4.4 (kitkat)用
+### Android 4.4 (kitkat)
 [Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/11/30更新)
 * CyanogenMod 11.0 ベース
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
@@ -21,7 +21,7 @@
 * その他、↓と同じ
 
 ***
-### Android 4.3 (jb-mr2)用
+### Android 4.3 (jb-mr2)
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/19更新)
 * CyanogenMod 10.2 ベース
 * non-cm版(CyanogenMod以外のROM向け)のみ以下変更
@@ -31,7 +31,7 @@
 * その他、↓と同じ
 
 ***
-### Android 4.2 (jb-mr1)用
+### Android 4.2 (jb-mr1)
 [Mms-cm-10.1-mod.apk](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/01更新)
 * CyanogenMod 10.1 ベース
 * パッケージ名をcom.android.mms2に変更 (ユーザーアプリとしてインストール可)
