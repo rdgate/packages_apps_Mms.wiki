@@ -5,6 +5,7 @@
 * リッチテキストメール文字化け対策
 * クイックリプライ
 * ジェスチャーテンプレート
+* メッセージ本文中にエンター入力で改行可
 * 非root端末にユーザーアプリとしてインストール可
 
 ![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)　
@@ -38,13 +39,12 @@
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
 * AOKP jb-mr1 ベース
 * パッケージ名はcom.android.mmsのまま (/system/app/Mms.apkと差し替え要)
-* <strike>絵文字コードをSoftBank private Unicode emoji code pointsに変更</strike> → SoftBank絵文字コード選択オプション(cm10.1から移植)をAOKPにmerge
-* 絵文字をカーソル位置に挿入するように修正(cm10から移植) → AOKPにmerge
-* カスタムUser-Agentオプション追加(cm7から移植) → AOKPにmerge
-* <strike>Enterキーで送信する/しないオプション追加(cm7から移植)</strike> → AOKPに別実装(ソフトキーボードタイプ)がmergeされたためrevert
+* SoftBank絵文字コード選択オプション(cm10.1から移植、AOKPにcommit済)
+* 絵文字をカーソル位置に挿入するように修正(cm10から移植、AOKPにcommit済)
+* カスタムUser-Agentオプション追加(cm7から移植、AOKPにcommit済)
 * 添付画像リサイズ max 640x480 -> 1300x1300に変更
 <br>
-（以下、【Google】 Galaxy Nexus Global 【Samsung】 Part2 [>>455](http://anago.2ch.net/test/read.cgi/smartphone/1326612375/455)氏のソースからmerge）
+（以下、【Google】 Galaxy Nexus Global 【Samsung】 Part2 [>>455](http://anago.2ch.net/test/read.cgi/smartphone/1326612375/455)氏のソースをmerge）
 * [Yahooメールとかのリッチテキストメール文字化け対策](http://blog.takuo.jp/2010/09/yahoo-rich-text-mail-mmsapk.html)(takuo氏の2.x向けから移植)
 * メールアドレスのインテントで起動
 * 送信先候補にメールアドレスを追加
