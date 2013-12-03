@@ -7,7 +7,7 @@
 * クイックリプライ
 * ジェスチャーテンプレート
 * メッセージ本文中にエンター入力で改行可
-* 非root端末にユーザーアプリとしてインストール可
+* 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
 
 ![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)　
 ![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)　
