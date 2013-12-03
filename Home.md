@@ -22,12 +22,8 @@
 
 ***
 ### Android 4.3 (jb-mr2)
-[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/10/19更新)
+[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/03更新)
 * CyanogenMod 10.2 ベース
-* non-cm版(CyanogenMod以外のROM向け)のみ以下変更
- * GestureLibrary取り込み (不要だったかも…)
- * ブラックリスト機能削除
- * パッケージ名をcom.android.mms2に変更 (ユーザーアプリとしてインストール可)
 * その他、↓と同じ
 
 ***
