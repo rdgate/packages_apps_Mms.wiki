@@ -31,7 +31,7 @@
 ### Android 4.2 (jb-mr1)
 [Mms-cm-10.1-mod.apk](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/01更新)
 * CyanogenMod 10.1 ベース
-* パッケージ名をcom.android.mms2に変更 (ユーザーアプリとしてインストール可)
+* パッケージ名をcom.android.mms2に変更 (でも、4.2では /system/app にインストール必要)
 * その他、↓と同じ
 
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
