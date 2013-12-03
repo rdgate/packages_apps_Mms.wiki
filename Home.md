@@ -24,6 +24,7 @@
 ### Android 4.3 (jb-mr2)
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/03更新)
 * CyanogenMod 10.2 ベース
+* ブラックリスト非対応ROMでも動作可 (cm11から移植、non-cm版を統合)
 * その他、↓と同じ
 
 ***
