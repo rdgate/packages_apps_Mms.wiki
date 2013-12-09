@@ -32,7 +32,7 @@
 
 ***
 ### Android 4.2 (jb-mr1)
-[Mms-cm-10.1-mod.apk](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/01更新)
+[Mms-cm-10.1-mod.apk](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/09更新)
 * CyanogenMod 10.1 ベース
 * パッケージ名をcom.android.mms2に変更 (でも、4.2では /system/app にインストール必要)
 * スピーチバブルテーマを追加
