@@ -21,14 +21,14 @@
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
 * 絵文字対応 (cm10から移植)
 * エンター入力で改行できない不具合を修正
-* スピーチバブルテーマを追加
 * その他、ほぼ↓と同じ
 
 ***
 ### Android 4.3 (jb-mr2)
-[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/03更新)
+[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/09更新)
 * CyanogenMod 10.2 ベース
 * ブラックリスト非対応ROMでも動作可 (cm11から移植、non-cm版を統合)
+* スピーチバブルテーマを追加
 * その他、↓と同じ
 
 ***
