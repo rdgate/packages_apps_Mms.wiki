@@ -31,7 +31,7 @@
 [Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/09更新)
 * CyanogenMod 10.2 ベース
 * ブラックリスト非対応ROMでも動作可 (cm11から移植、non-cm版を統合)
-* その他、↓と同じ
+* その他、ほぼ↓と同じ
 
 ***
 ### Android 4.2 (jb-mr1)
@@ -39,7 +39,7 @@
 * CyanogenMod 10.1 ベース
 * パッケージ名をcom.android.mms2に変更 (でも、4.2では /system/app にインストール必要)
 * スピーチバブルテーマを追加
-* その他、↓と同じ
+* その他、ほぼ↓と同じ
 
 [Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
 * AOKP jb-mr1 ベース
