@@ -1,6 +1,6 @@
 ソフトバンクで使えるMms.apk for Android 4.2 / 4.3 / 4.4
+* テーマ切替(オリジナル/スピーチバブル)
 * 絵文字対応
-* スピーチバブルテーマ
 * カスタムUser-Agent
 * 送信先候補メールアドレス表示
 * メールアドレスインテント起動
@@ -10,7 +10,7 @@
 * メッセージ本文中にエンター入力で改行可
 * 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
 
-[![デフォルトテーマ](https://dl.dropbox.com/s/s7a53pew47f4cts/default.jpg)](https://dl.dropbox.com/s/otf57m6lxvoyfat/default-large.jpg)　
+[![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)](https://dl.dropbox.com/s/05wpodl8kzh629k/emoji-large.jpg)　
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
