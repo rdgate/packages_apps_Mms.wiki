@@ -10,10 +10,13 @@
 * メッセージ本文中にエンター入力で改行可
 * 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
 
-[![スピーチバブル](https://dl.dropbox.com/s/epgyiewexce0m3h/conversation.jpg)](https://dl.dropbox.com/s/ui8urz2oxbw0rdr/conversation-large.jpg)　
+[![デフォルトテーマ](https://dl.dropbox.com/s/s7a53pew47f4cts/default.jpg)](https://dl.dropbox.com/s/otf57m6lxvoyfat/default-large.jpg)　
+[![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)](https://dl.dropbox.com/s/05wpodl8kzh629k/emoji-large.jpg)　
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
+<!--
 [![ジェスチャーテンプレート](https://dl.dropbox.com/s/n7nwgrwrvd85o2u/gesture.jpg)](https://dl.dropbox.com/s/77bpotwz81ifddb/gesture-large.jpg)
+-->
 ***
 ### Android 4.4 (kitkat)
 [Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/09更新)
