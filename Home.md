@@ -9,6 +9,7 @@
 * ジェスチャーテンプレート
 * メッセージ本文中にエンター入力で改行可
 * 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
+* ダークテーマ版有り (4.4のみ)
 
 [![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
@@ -25,7 +26,7 @@
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
 * 絵文字対応 (cm10から移植)
 * エンター入力で改行できない不具合を修正
-* Inverted版追加
+* ダークテーマ(Inverted)版追加
 * 宛先に国際電番等を入力したときのオートコンプリート不具合を修正
 * Email宛先チップをクリックしたときEmail候補を表示
 * その他、ほぼ↓と同じ
