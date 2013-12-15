@@ -12,7 +12,7 @@
 
 [![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
-[![ダークバブルテーマ](https://dl.dropbox.com/s/vghgulpt925pwo5/inverted-bubbles.jpg)](https://dl.dropbox.com/s/2eil2pl8rdmlbw9/inverted-bubbles-large.jpg)]　
+[![ダークバブルテーマ](https://dl.dropbox.com/s/vghgulpt925pwo5/inverted-bubbles.jpg)](https://dl.dropbox.com/s/2eil2pl8rdmlbw9/inverted-bubbles-large.jpg)　
 [![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)](https://dl.dropbox.com/s/05wpodl8kzh629k/emoji-large.jpg)　
 <!--
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
@@ -20,12 +20,13 @@
 -->
 ***
 ### Android 4.4 (kitkat)
-[Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/13更新)
+[Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/15更新)
 * CyanogenMod 11.0 ベース
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
 * 絵文字対応 (cm10から移植)
 * エンター入力で改行できない不具合を修正
 * Inverted版追加
+* 宛先に国際電番等を入力したときのオートコンプリート不具合を修正
 * その他、ほぼ↓と同じ
 
 ***
