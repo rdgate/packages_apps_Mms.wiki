@@ -21,7 +21,7 @@
 -->
 ***
 ### Android 4.4 (kitkat)
-[Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/18更新)
+[Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/20更新)
 * CyanogenMod 11.0 ベース
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
 * 絵文字対応 (cm10から移植)
