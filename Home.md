@@ -21,7 +21,10 @@
 -->
 ***
 ### Android 4.4 (kitkat)
-[Mms-cm-11.0-mod.apk](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/20更新)
+#### インストール方法
+通常はMms.apkをユーザーアプリとしてインストールできます。/system/priv-app に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
+
+[Mms-cm-11.0-mod](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2013/12/20更新)
 * CyanogenMod 11.0 ベース
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
 * 絵文字対応 (cm10から移植)
@@ -34,20 +37,20 @@
 
 ***
 ### Android 4.3 (jb-mr2)
-[Mms-cm-10.2-mod.apk](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/09更新)
+[Mms-cm-10.2-mod](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2013/12/09更新)
 * CyanogenMod 10.2 ベース
 * ブラックリスト非対応ROMでも動作可 (cm11から移植、non-cm版を統合)
 * その他、ほぼ↓と同じ
 
 ***
 ### Android 4.2 (jb-mr1)
-[Mms-cm-10.1-mod.apk](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/09更新)
+[Mms-cm-10.1-mod](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2013/12/09更新)
 * CyanogenMod 10.1 ベース
 * パッケージ名をcom.android.mms2に変更 (でも、4.2では /system/app にインストール必要)
 * スピーチバブルテーマを追加
 * その他、ほぼ↓と同じ
 
-[Mms-aokp-jb-mr1-mod.apk](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
+[Mms-aokp-jb-mr1-mod](https://www.dropbox.com/sh/dka9q4920equqiz/6ntrVJ9eIh) (2013/06/25更新)
 * AOKP jb-mr1 ベース
 * パッケージ名はcom.android.mmsのまま (/system/app/Mms.apkと差し替え要)
 * SoftBank絵文字コード選択オプション (cm10.1から移植、AOKPにcommit済)
