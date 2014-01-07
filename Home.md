@@ -1,5 +1,4 @@
 ソフトバンクで使えるMms.apk for Android 4.2 / 4.3 / 4.4
-* スピーチバブルテーマ (アバター非表示可)
 * 絵文字対応
 * カスタムUser-Agent
 * 送信先候補メールアドレス表示
@@ -9,6 +8,7 @@
 * ジェスチャーテンプレート
 * メッセージ本文中にエンター入力で改行可
 * 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
+* スピーチバブルテーマ (アバター非表示可)
 * ダークテーマ(inverted)版あり
 
 [![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
