@@ -1,4 +1,4 @@
-ソフトバンクで使えるMms.apk for Android 4.2 / 4.3 / 4.4
+* Android 4.2 / 4.3 / 4.4用
 * 絵文字対応
 * カスタムUser-Agent
 * 送信先候補メールアドレス表示
@@ -19,7 +19,7 @@
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
 [![ジェスチャーテンプレート](https://dl.dropbox.com/s/n7nwgrwrvd85o2u/gesture.jpg)](https://dl.dropbox.com/s/77bpotwz81ifddb/gesture-large.jpg)
 -->
-#### インストール方法
+### インストール方法
 通常はMms.apkをユーザーアプリとしてインストールできます。/system/app (4.4では/system/priv-app) に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
 ***
 ### Android 4.4 (kitkat)
