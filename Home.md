@@ -14,11 +14,12 @@
 * アバター非表示可
 * ダークテーマ(inverted)版あり
 
-[![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
+[![ブルーバブルテーマ](https://dl.dropbox.com/s/wtk6qlb143iumxe/blue-bubbles.jpg)](https://dl.dropbox.com/s/pjcf2pw93rvdemh/blue-bubbles-large.jpg)　
 [![ダークバブルテーマ](https://dl.dropbox.com/s/vghgulpt925pwo5/inverted-bubbles.jpg)](https://dl.dropbox.com/s/2eil2pl8rdmlbw9/inverted-bubbles-large.jpg)　
 [![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)](https://dl.dropbox.com/s/05wpodl8kzh629k/emoji-large.jpg)　
 <!--
+[![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
 [![ジェスチャーテンプレート](https://dl.dropbox.com/s/n7nwgrwrvd85o2u/gesture.jpg)](https://dl.dropbox.com/s/77bpotwz81ifddb/gesture-large.jpg)
 -->
