@@ -36,13 +36,13 @@
 * その他、ほぼ↓と同じ
 
 ## Android 4.3 (jb-mr2)
-###[Mms-cm-10.2-mod](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2014/01/22更新)
+###[Mms-cm-10.2-mod](https://www.dropbox.com/sh/0vu792uctx9ibvx/z5ZFEAeXYc) (2014/02/08更新)
 * CyanogenMod 10.2 ベース
 * ブラックリスト非対応ROMでも動作可 (cm11から移植、non-cm版を統合)
 * その他、ほぼ↓と同じ
 
 ## Android 4.2 (jb-mr1)
-###[Mms-cm-10.1-mod](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2014/01/22更新)
+###[Mms-cm-10.1-mod](https://www.dropbox.com/sh/ifda1xor4svj85s/gbXOjYTFQN) (2014/02/08更新)
 * CyanogenMod 10.1 ベース
 * パッケージ名をcom.android.mms2に変更 (でも、4.2では /system/app にインストール必要)
 * スピーチバブルテーマを追加
