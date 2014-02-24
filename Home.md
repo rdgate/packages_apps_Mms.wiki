@@ -13,6 +13,7 @@
 * スピーチバブルテーマ
 * アバター非表示可
 * ダークテーマ(inverted)版あり
+* 連絡帳情報の挿入
 
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![ブルーバブルテーマ](https://dl.dropbox.com/s/wtk6qlb143iumxe/blue-bubbles.jpg)](https://dl.dropbox.com/s/pjcf2pw93rvdemh/blue-bubbles-large.jpg)　
@@ -32,6 +33,7 @@
 * パッケージ名はcom.android.mmsのまま (Nexus 5 Stock ROMに入っていないので)
 * 絵文字対応 (cm10から移植)
 * cm11のエンター入力で改行できない不具合を修正
+* メッセージ編集メニューに「連絡帳情報の挿入」を追加
 * その他、ほぼ↓と同じ
 
 ## Android 4.3 (jb-mr2)
