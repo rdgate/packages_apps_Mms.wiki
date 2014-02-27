@@ -8,12 +8,11 @@
 * リッチテキストメール文字化け対策
 * クイックリプライ
 * ジェスチャーテンプレート
-* メッセージ本文中にエンター入力で改行可
-* 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
-* スピーチバブルテーマ
-* アバター非表示可
-* ダークテーマ(inverted)版あり
 * 連絡帳情報の挿入
+* メッセージ本文中にエンター入力で改行可
+* アバター非表示可
+* スピーチバブル
+* 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
 
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![ブルーバブルテーマ](https://dl.dropbox.com/s/wtk6qlb143iumxe/blue-bubbles.jpg)](https://dl.dropbox.com/s/pjcf2pw93rvdemh/blue-bubbles-large.jpg)　
