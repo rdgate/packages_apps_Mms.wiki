@@ -15,10 +15,10 @@
 * 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
 
 ### SoftBankメール3.9と比較
-項目|Mms.apk|SoftBankメール3.9
+項目|SoftBankメール3.9|Mms.apk
 ---|:-:|:-:
-MMSサイズ|300kBまで|2MBまで
-WiFiのみで送受信|×|○
+MMSサイズ上限|2MBまで|300kBまで
+WiFiのみで送受信|○|×
 
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![ブルーバブルテーマ](https://dl.dropbox.com/s/wtk6qlb143iumxe/blue-bubbles.jpg)](https://dl.dropbox.com/s/pjcf2pw93rvdemh/blue-bubbles-large.jpg)　
