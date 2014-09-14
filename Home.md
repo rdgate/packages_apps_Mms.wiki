@@ -14,12 +14,6 @@
 * スピーチバブル
 * 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
 
-### SoftBankメール3.9と比較
-項目|SoftBankメール3.9|Mms.apk
----|:-:|:-:
-MMSサイズ上限|2MBまで|300kBまで
-WiFiのみで送受信|○|×
-
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![ブルーバブルテーマ](https://dl.dropbox.com/s/wtk6qlb143iumxe/blue-bubbles.jpg)](https://dl.dropbox.com/s/pjcf2pw93rvdemh/blue-bubbles-large.jpg)　
 [![ダークバブルテーマ](https://dl.dropbox.com/s/vghgulpt925pwo5/inverted-bubbles.jpg)](https://dl.dropbox.com/s/2eil2pl8rdmlbw9/inverted-bubbles-large.jpg)　
@@ -29,6 +23,13 @@ WiFiのみで送受信|○|×
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
 [![ジェスチャーテンプレート](https://dl.dropbox.com/s/n7nwgrwrvd85o2u/gesture.jpg)](https://dl.dropbox.com/s/77bpotwz81ifddb/gesture-large.jpg)
 -->
+
+## SoftBankメール3.9との比較
+項目|SoftBankメール|Mms.apk
+---|:-:|:-:
+MMSサイズ上限|2MB|300kB
+WiFiのみで送受信|○|×
+
 ## インストール方法
 通常はMms.apkをユーザーアプリとしてインストールできます。/system/app (4.4では/system/priv-app) に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
 
