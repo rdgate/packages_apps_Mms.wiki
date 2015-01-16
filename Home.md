@@ -1,37 +1,40 @@
 # ソフトバンクで使えるMms.apk
 ## 概要
-* Android 4.2 / 4.3 / 4.4 用
-* 絵文字対応
-* カスタムUser-Agent
-* 送信先候補メールアドレス表示
+* Android 4.2 / 4.3 / 4.4 / 5.0 用
+* 宛先メールアドレス候補表示
 * メールアドレスインテント起動
-* リッチテキストメール文字化け対策
+* リッチテキスト文字化け対策
+* メッセージ編集中に改行可
 * クイックリプライ
-* ジェスチャーテンプレート
-* 連絡帳情報の挿入
-* メッセージ本文中にエンター入力で改行可
-* アバター非表示可
-* スピーチバブル
-* 非root端末にユーザーアプリとしてインストール可 (4.2を除く)
+* ジェスチャーテンプレート  
+* etc...
 
+[![Lollipop](https://dl.dropbox.com/s/x2slehnz4whd493/small.jpg)](https://dl.dropbox.com/s/z00547z63grmaee/large.jpg)　
+<!--
 [![スピーチバブルテーマ](https://dl.dropbox.com/s/9wtkzhdiqwyziqc/bubbles.jpg)](https://dl.dropbox.com/s/hvvv6nkyo7qq3xh/bubbles-large.jpg)　
 [![ブルーバブルテーマ](https://dl.dropbox.com/s/wtk6qlb143iumxe/blue-bubbles.jpg)](https://dl.dropbox.com/s/pjcf2pw93rvdemh/blue-bubbles-large.jpg)　
 [![ダークバブルテーマ](https://dl.dropbox.com/s/vghgulpt925pwo5/inverted-bubbles.jpg)](https://dl.dropbox.com/s/2eil2pl8rdmlbw9/inverted-bubbles-large.jpg)　
 [![絵文字](https://dl.dropbox.com/s/tsfjvqzp15ex32r/emoji.jpg)](https://dl.dropbox.com/s/05wpodl8kzh629k/emoji-large.jpg)　
-<!--
 [![オリジナルテーマ](https://dl.dropbox.com/s/lu93smn8pqoq3ki/original.jpg)](https://dl.dropbox.com/s/922seigvlq0t94x/original-large.jpg)　
 [![カスタムUser-Agent](https://dl.dropbox.com/s/1n8c6sqvtza33tu/user-agent.jpg)](https://dl.dropbox.com/s/wkqy90zr5muy9wa/user-agent-large.jpg)　
 [![ジェスチャーテンプレート](https://dl.dropbox.com/s/n7nwgrwrvd85o2u/gesture.jpg)](https://dl.dropbox.com/s/77bpotwz81ifddb/gesture-large.jpg)
 -->
 
-## SoftBankメール3.9との比較
+## SoftBankメール3.10との比較
 項目|SoftBankメール|Mms.apk
 ---|:-:|:-:
 MMSサイズ上限|2MB|300kB
 WiFiのみで送受信|○|×
 
 ## インストール方法
-通常はMms.apkをユーザーアプリとしてインストールできます。/system/app (4.4では/system/priv-app) に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
+提供元不明のアプリのインストールを許可する設定にすれば、通常はMms.apkをユーザーアプリとしてインストールできます。  
+/system/app (4.4では/system/priv-app) に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
+
+## Android 5.0 (lollipop)
+###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/01/16更新)
+* EuphoriaのMms.apk ベース
+* 不具合修正など
+* その他、ほぼ↓と同じ
 
 ## Android 4.4 (kitkat)
 ###[Mms-cm-11.0-mod](https://www.dropbox.com/sh/02tv3nyjillbocv/E9lEmZYy-h) (2014/03/15更新)
