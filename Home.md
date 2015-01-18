@@ -6,7 +6,7 @@
 * リッチテキスト文字化け対策
 * メッセージ編集中に改行可
 * クイックリプライ
-* ジェスチャーテンプレート  
+* メッセージテンプレート  
 * etc...
 
 [![Lollipop](https://dl.dropbox.com/s/x2slehnz4whd493/small.jpg)](https://dl.dropbox.com/s/z00547z63grmaee/large.jpg)　
@@ -31,8 +31,12 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 /system/app (4.4では/system/priv-app) に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
 
 ## Android 5.0 (lollipop)
-###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/01/17更新)
-* EuphoriaのMms.apk ベース
+###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/01/19更新)
+* CyanogenMod 12.0 ベース
+* その他、ほぼ↓と同じ
+
+###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/01/18更新)
+* Euphoria-OS ベース
 * cm12から適当にcherry-pick
 * 不具合修正など
 * その他、ほぼ↓と同じ
