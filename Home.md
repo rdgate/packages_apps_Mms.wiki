@@ -28,7 +28,7 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 
 ## インストール方法
 提供元不明のアプリのインストールを許可すれば、通常はMms.apkをユーザーアプリとしてインストールできます。  
-/system/app (4.4では/system/priv-app) に既にMms.apkが存在してインストールできない場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
+/system/app (4.4以降では/system/priv-app) に既にMms.apkが存在して、正しくインストールできない、または再起動後に元に戻ってしまう場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
 
 ## Android 5.0 (lollipop)
 ###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/01/19更新)
