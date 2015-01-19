@@ -32,11 +32,11 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 
 ## Android 5.0 (lollipop)
 ###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/01/19更新)
-* CyanogenMod 12.0 ベース
+* CyanogenMod 12.0 ベース (cm12専用)
 * その他、ほぼ↓と同じ
 
 ###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/01/18更新)
-* Euphoria-OS ベース
+* Euphoria-OS ベース (汎用)
 * cm12から適当にcherry-pick
 * 不具合修正など
 * その他、ほぼ↓と同じ
