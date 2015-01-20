@@ -28,7 +28,7 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 
 ## インストール方法
 提供元不明のアプリのインストールを許可すれば、通常はMms.apkをユーザーアプリとしてインストールできます。  
-/system/app (4.4以降では/system/priv-app) に既にMms.apkが存在して、正しくインストールできない、または再起動後に元に戻ってしまう場合は、リカバリからUpdate-Mms.zipをフラッシュしてください。
+システムに既にMms.apkが存在する場合は、リカバリからUpdate-Mms.zipをフラッシュし、起動後にアプリのデータを一度削除してください。
 
 ## Android 5.0 (lollipop)
 ###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/01/20更新)
@@ -38,7 +38,7 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 
 ###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/01/20更新)
 * Euphoria-OS ベース
-* どのROMでも動作可 (cm12の場合はインストール後アプリのデータを削除してください)
+* どのROMでも動作可
 * cm12のパッチを適当にcherry-pick
 * 不具合修正など
 * その他、ほぼ↓と同じ
