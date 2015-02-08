@@ -31,7 +31,7 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 システムに既にMms.apkが存在する場合は、リカバリからUpdate-Mms.zipをフラッシュし、起動後にアプリのデータを一度削除してください。
 
 ## Android 5.0 (lollipop)
-###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/01/20更新)
+###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/02/08更新)
 * CyanogenMod 12.0 ベース
 * cm12専用 (他のROMでは動きません)
 * その他、ほぼ↓と同じ
