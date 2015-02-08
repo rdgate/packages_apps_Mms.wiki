@@ -36,7 +36,7 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 * cm12専用 (他のROMでは動きません)
 * その他、ほぼ↓と同じ
 
-###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/01/20更新)
+###[Mms-lollipop-mod](https://www.dropbox.com/sh/z6p00xqzzv96xmg/AACp1iA8-ZN0pdbGTv7JFuo3a?dl=0) (2015/02/08更新)
 * Euphoria-OS ベース
 * どのROMでも動作可
 * cm12のパッチを適当にcherry-pick
