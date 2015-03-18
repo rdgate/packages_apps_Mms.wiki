@@ -30,6 +30,11 @@ WiFiのみで送受信|○ (Lollipopでは×)|×
 提供元不明のアプリのインストールを許可すれば、通常はMms.apkをユーザーアプリとしてインストールできます。  
 システムに既にMms.apkが存在する場合は、リカバリからUpdate-Mms.zipをフラッシュし、起動後にアプリのデータを一度削除してください。
 
+## Android 5.1 (lollipop-mr1)
+###[Mms-lollipop-mr1-mod](https://www.dropbox.com/sh/7uu69waw323qkof/AAB1Ziq2pc5RVbAYN5Vcl840a?dl=0) (2015/03/19更新)
+* Euphoria-OS ベース
+* その他、ほぼ↓と同じ
+
 ## Android 5.0 (lollipop)
 ###[Mms-cm-12.0-mod](https://www.dropbox.com/sh/qzsxeo8qgyfqnur/AACt8qSTR4pq-wCQ_itefruUa?dl=0) (2015/02/11更新)
 * CyanogenMod 12.0 ベース
